@@ -1,28 +1,37 @@
-<h1 align="center">Hello 👋, I'm Ayush Yadav</h1>
-<h3 align="center">A passionate Data Analyst</h3>
+# Hi, I’m Ayush 👋
 
-🌱 I’m Recently Graduated Bachelor’s of Computer Applications (BCA).
-  
->  Aspiring Data Analyst with strong foundations in:
-- Python for Data Analysis SQL for data querying Statistics & Exploratory.
-- Data Analysis & Data Visualization (Matplotlib, Seaborn, Power BI – beginner).
+### Emerging Software Developer | Java · Spring Boot · React · Node.js
 
-- 💬 Ask me about **Python (Pandas, NumPy) SQL Queries & Data Cleaning EDA, Dashboards, and Business Insights Beginner-friendly Machine Learning concepts.**
+I’m an MCA student at Graphic Era Hill University (BCA-2025), building my skills in full-stack development and working towards a Software Development Engineer role.
 
-> 📫 How to reach me - **ayushyadav.code@gmail.com**
+## 🚀 Current focus
+- Building REST APIs with **Spring Boot** and **Express.js**
+- Creating user interfaces with **React**
+- Designing relational databases with **MySQL**
+- Practising **Data Structures & Algorithms** in Java
 
-- ⚡ Fun fact **I enjoy turning raw data into insights almost as much as debugging at 2 AM 😄**
+## 🛠️ Tech stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ayush yadav" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ayush yadav" height="30" width="40" /></a>
-<a href="https://kaggle.com/ayushyadavcode" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="ayushyadavcode" height="30" width="40" /></a>
-</p>
+**Languages**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> 
-<a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Backend**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+
+**Frontend and database**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+## 📌 Projects
+- **React SVG Debugging Visualizer:** an interactive flowchart of a debugging workflow
+- **Python Task Manager:** a console to-do app with task filtering and JSON persistence
+
+## 🌱 Also learning
+DBMS and System Design
